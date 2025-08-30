@@ -1,0 +1,1 @@
+{"entries":[],"headings":["引言","梯度下降算法回顾","批量梯度下降batch-gradient-descent","随机梯度下降算法","基本思想","算法描述","小批量随机梯度下降mini-batch-sgd","python实现","sgd的优缺点","优点","缺点","sgd的改进算法","动量法momentum","adagrad","adam","实际应用建议","总结"]}

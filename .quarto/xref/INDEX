@@ -1,0 +1,17 @@
+{
+  "posts/post-with-code/index.qmd": {
+    "index.html": "87ca240e"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "fe3be985"
+  },
+  "index.qmd": {
+    "index.html": "0001a363"
+  },
+  "about.qmd": {
+    "about.html": "0bfb4a51"
+  },
+  "posts/stochastic-gradient-descent/index.qmd": {
+    "index.html": "b8bb0194"
+  }
+}

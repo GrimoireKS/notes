@@ -1,0 +1,16 @@
+---
+title: "About"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/GrimoireKS
+    - icon: Douban
+      text: Douban
+      href: https://www.douban.com/people/delta3
+
+---
+
+记录一下笔记，大概会没有什么条理性，而且会有很多AI生成的内容
